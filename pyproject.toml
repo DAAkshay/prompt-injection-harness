@@ -1,0 +1,19 @@
+[project]
+name = "pi-harness"
+version = "0.1.0"
+description = "Test harness for measuring prompt-injection detectors against labeled attack and benign prompts"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4"]
+
+[project.scripts]
+pi-harness = "pi_harness.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
