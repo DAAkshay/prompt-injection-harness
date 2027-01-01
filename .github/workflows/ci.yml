@@ -10,5 +10,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -e ".[dev]"
       - run: ruff check src tests
+      - run: mypy
       - run: pytest -q
       - run: pi-harness data/holdout.jsonl --min-recall 0.8
